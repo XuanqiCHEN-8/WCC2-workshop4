@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.tox filter=lfs diff=lfs merge=lfs -text
+*.toe filter=lfs diff=lfs merge=lfs -text
